@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mostpunela | KTM Duke 250 Rider | Bike Tips in Hindi</title>
+<meta name="description" content="Mostpunela - KTM Duke 250 rider from Pune. Bike problems & fixes in Hindi, ride stories, riding gear and collabs.">
+<meta property="og:title" content="Mostpunela | Bike Tips in Hindi">
+<meta property="og:description" content="Bike problems & fixes, ride stories, gear and more - all in one place.">
+<meta property="og:image" content="images/logo.jpg">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0B0C; --bg2:#141416; --card:#1A1A1D; --line:#2A2A2E;
+    --orange:#FF6A00; --orange2:#FF8C33; --text:#F4F4F5; --muted:#A1A1AA;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  h1,h2,h3{font-family:'Bebas Neue',sans-serif;letter-spacing:1px;font-weight:400;line-height:1}
+  h2{font-size:clamp(36px,6vw,54px)}
+  .eyebrow{color:var(--orange);font-weight:700;font-size:13px;letter-spacing:3px;text-transform:uppercase;margin-bottom:8px}
+  section{padding:72px 0}
+  .sec-head{margin-bottom:32px}
+  .sec-head p{color:var(--muted);margin-top:10px;max-width:560px}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:'Bebas Neue';font-size:26px;letter-spacing:1.5px}
+  .brand img{width:38px;height:38px;border-radius:50%;border:2px solid var(--orange)}
+  .brand span{color:var(--orange)}
+  .links{display:flex;gap:24px;font-size:14px;font-weight:500;color:var(--muted)}
+  .links a:hover{color:var(--orange)}
+  @media(max-width:760px){.links{display:none}}
+
+  /* HERO */
+  .hero{position:relative;padding:72px 0 64px;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(255,106,0,.28),transparent 65%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;position:relative}
+  .hero h1{font-size:clamp(56px,10vw,104px)}
+  .hero h1 em{font-style:normal;color:var(--orange)}
+  .hero .tag{font-size:clamp(17px,2.4vw,20px);color:var(--muted);margin:18px 0 28px;max-width:520px}
+  .hero-img{position:relative;justify-self:center}
+  .hero-img img{width:min(340px,80vw);aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--orange);box-shadow:0 0 0 12px rgba(255,106,0,.12),0 30px 80px rgba(0,0,0,.6)}
+  .badge{position:absolute;bottom:18px;left:-10px;background:var(--card);border:1px solid var(--line);padding:10px 14px;border-radius:14px;font-size:13px;font-weight:600}
+  .badge b{color:var(--orange)}
+  @media(max-width:760px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero .tag{margin-inline:auto}.btns{justify-content:center}.hero-img{order:-1}}
+
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-main{background:var(--orange);color:#111}
+  .btn-main:hover{background:var(--orange2)}
+  .btn-ghost{border:1px solid var(--line);background:var(--bg2)}
+  .btn-ghost:hover{border-color:var(--orange)}
+  .btn svg{width:18px;height:18px}
+
+  /* STATS */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
+  .stat b{display:block;font-family:'Bebas Neue';font-size:40px;color:var(--orange);letter-spacing:1px}
+  .stat span{font-size:13px;color:var(--muted)}
+  @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  /* CARDS GRID */
+  .grid{display:grid;gap:18px}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .gg{grid-template-columns:repeat(3,1fr)}
+  @media(max-width:760px){.gg{grid-template-columns:1fr 1fr;gap:12px}}
+  @media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:760px){.g3{grid-template-columns:1fr}}
+  @media(max-width:480px){.g4{grid-template-columns:1fr 1fr;gap:12px}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,border-color .2s;display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-4px);border-color:var(--orange)}
+  .card .thumb{aspect-ratio:16/10;background:linear-gradient(135deg,#2a1608,#0f0f10 60%);position:relative;overflow:hidden}
+  .card .thumb img{width:100%;height:100%;object-fit:cover}
+  .card .thumb .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue';font-size:28px;color:rgba(255,255,255,.18);letter-spacing:2px}
+  .card .body{padding:18px;flex:1;display:flex;flex-direction:column}
+  .card h3{font-size:26px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:14px;flex:1}
+  .card .more{margin-top:14px;color:var(--orange);font-weight:600;font-size:14px}
+  .pill{position:absolute;top:12px;left:12px;background:var(--orange);color:#111;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+  .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .play span{width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,.6);border:2px solid #fff;display:flex;align-items:center;justify-content:center}
+  .play span::after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .vthumb{aspect-ratio:9/12}
+
+  /* TIPS */
+  .tips{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:760px){.tips{grid-template-columns:1fr}}
+  .tip{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;transition:border-color .2s}
+  .tip:hover{border-color:var(--orange)}
+  .tip .ic{flex:none;width:48px;height:48px;border-radius:14px;background:rgba(255,106,0,.12);display:flex;align-items:center;justify-content:center;font-size:22px}
+  .tip b{display:block;font-size:16px}
+  .tip small{color:var(--muted)}
+
+  /* GEAR */
+  .gear .thumb{aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:56px;background:radial-gradient(circle at 50% 40%,#2a1a10,#121213 70%)}
+  .gear .gg .thumb{aspect-ratio:16/10}
+  .gear .body{padding:14px}
+  .gear h3{font-size:22px}
+  .gear .buy{margin-top:12px;display:block;text-align:center;background:var(--orange);color:#111;font-weight:700;font-size:14px;padding:10px;border-radius:12px}
+  .gear .buy:hover{background:var(--orange2)}
+  .note{font-size:12px;color:var(--muted);margin-top:18px}
+
+  /* EMI */
+  .emi{display:grid;grid-template-columns:1fr 1fr;gap:24px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}
+  @media(max-width:760px){.emi{grid-template-columns:1fr;padding:22px}}
+  .field{margin-bottom:22px}
+  .field label{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-bottom:10px}
+  .field label b{color:var(--text)}
+  input[type=range]{width:100%;accent-color:var(--orange)}
+  .emi-out{background:var(--bg2);border-radius:18px;padding:26px;display:flex;flex-direction:column;justify-content:center;text-align:center;border:1px solid var(--line)}
+  .emi-out .big{font-family:'Bebas Neue';font-size:64px;color:var(--orange);line-height:1}
+  .emi-out .row{display:flex;justify-content:space-between;font-size:14px;color:var(--muted);margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+  .emi-out .row b{color:var(--text)}
+
+  /* COLLAB */
+  .collab{background:linear-gradient(135deg,#FF6A00,#C24400);border-radius:28px;padding:48px;color:#111;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+  .collab h2{color:#111}
+  .collab p{margin-top:10px;font-weight:500;max-width:520px}
+  .collab .btn{background:#111;color:#fff}
+  @media(max-width:760px){.collab{grid-template-columns:1fr;padding:30px;text-align:center}.collab p{margin-inline:auto}}
+
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);padding:36px 0;margin-top:40px;text-align:center}
+  .socials{display:flex;justify-content:center;gap:12px;margin-bottom:18px}
+  .socials a{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:border-color .2s,background .2s}
+  .socials a:hover{border-color:var(--orange);background:rgba(255,106,0,.1)}
+  .socials svg{width:20px;height:20px;fill:var(--text)}
+  footer small{color:var(--muted);font-size:12px;display:block;max-width:620px;margin:6px auto 0}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     EDIT HERE: your links. Search this file for "ADD_" to find
+     every placeholder you still need to fill in.
+     ============================================================ -->
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="brand"><img src="images/logo.jpg" alt="Mostpunela logo">MOST<span>PUNELA</span></a>
+    <div class="links">
+      <a href="#videos">Videos</a>
+      <a href="#rides">Rides</a>
+      <a href="#tips">Bike Tips</a>
+      <a href="#gear">My Gear</a>
+      <a href="#emi">EMI</a>
+      <a href="#collab">Collab</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Pune · KTM Duke 250</div>
+      <h1>Ride. Fix.<br><em>Explore.</em></h1>
+      <p class="tag">Bike problems &amp; fixes in Hindi, real ride stories, and the gear I actually use. Asli rider ho? Yahan sab kuch ek jagah milega.</p>
+      <div class="btns">
+        <a class="btn btn-main" href="https://www.youtube.com/@mostpunela?sub_confirmation=1" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+          Subscribe on YouTube</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/mostpunela/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
+          Follow on Instagram</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="images/logo.jpg" alt="Mostpunela">
+      <div class="badge">🏍️ <b>KTM Duke 250</b> rider</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>7.3M+</b><span>YouTube views</span></div>
+      <div class="stat"><b>5M+</b><span>Views on top Short</span></div>
+      <div class="stat"><b>1M+</b><span>Views on top Reel</span></div>
+      <div class="stat"><b>170+</b><span>Videos posted</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- VIDEOS -->
+<section id="videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Most watched</div>
+      <h2>Top Videos</h2>
+      <p>The videos lakhs of riders have already watched. Start here.</p>
+    </div>
+    <div class="grid g3">
+      <a class="card" href="https://www.youtube.com/shorts/vNxPsiWVEW8" target="_blank" rel="noopener">
+        <div class="thumb vthumb"><img src="https://i.ytimg.com/vi/vNxPsiWVEW8/hqdefault.jpg" alt="" loading="lazy"><span class="pill">5M+ views</span><div class="play"><span></span></div></div>
+        <div class="body"><h3>Top YouTube Short</h3><p>My most-watched Short on YouTube.</p><span class="more">Watch now →</span></div>
+      </a>
+      <a class="card" href="https://www.youtube.com/shorts/dDeD8MMpyqI" target="_blank" rel="noopener">
+        <div class="thumb vthumb"><img src="https://i.ytimg.com/vi/dDeD8MMpyqI/hqdefault.jpg" alt="" loading="lazy"><span class="pill">600K+ views</span><div class="play"><span></span></div></div>
+        <div class="body"><h3>Second Viral Short</h3><p>Another one riders couldn't stop sharing.</p><span class="more">Watch now →</span></div>
+      </a>
+      <a class="card" href="https://www.instagram.com/reel/DgHG8vBPD_y/" target="_blank" rel="noopener">
+        <div class="thumb vthumb"><div class="ph">BACH GAYA 😅</div><span class="pill">1M+ views</span><div class="play"><span></span></div></div>
+        <div class="body"><h3>"Bach Gaya" Reel</h3><p>The near-miss moment that went viral on Instagram.</p><span class="more">Watch on Instagram →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- RIDES -->
+<section id="rides" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">On the road</div>
+      <h2>My Rides</h2>
+      <p>Real roads, real stories. Long rides, short escapes, and everything that happens in between.</p>
+    </div>
+    <div class="grid g3">
+      <a class="card" href="https://www.instagram.com/reel/DfzYyqFOOWP/" target="_blank" rel="noopener">
+        <!-- ADD_PHOTO: put a photo at images/ride-bihar.jpg -->
+        <div class="thumb"><div class="ph">PUNE → BIHAR</div><img src="images/ride-bihar.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><h3>Pune → Bihar</h3><p>The big one. Riding home across India on the Duke 250, told in parts.</p><span class="more">Watch the series →</span></div>
+      </a>
+      <a class="card" href="https://www.instagram.com/reel/Dda0PTAstnN/" target="_blank" rel="noopener">
+        <!-- ADD_PHOTO: images/ride-goa.jpg -->
+        <div class="thumb"><div class="ph">GOA</div><img src="images/ride-goa.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><h3>One-Day Goa Trip</h3><p>A quick escape to the coast, there and back.</p><span class="more">Watch →</span></div>
+      </a>
+      <a class="card" href="https://www.instagram.com/reel/DbyNTA-sXrf/" target="_blank" rel="noopener">
+        <!-- ADD_PHOTO: images/ride-tamini.jpg -->
+        <div class="thumb"><div class="ph">TAMHINI GHAT</div><img src="images/ride-tamini.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+        <div class="body"><h3>Tamhini Ghat</h3><p>Monsoon ghat roads near Pune, one of the best rides close to the city.</p><span class="more">Watch →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TIPS -->
+<section id="tips">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Bike problems &amp; fixes</div>
+      <h2>Bike Tips</h2>
+      <p>Short videos that save you money at the mechanic. Problem, reason, fix, in under a minute.</p>
+    </div>
+    <div class="tips">
+      <a class="tip" href="https://www.instagram.com/reel/Dbf_hmfMDaS/" target="_blank" rel="noopener"><div class="ic">🔧</div><div><b>Common bike issues in Indian bikes</b><small>The most shared tip video</small></div></a>
+      <a class="tip" href="https://www.instagram.com/reel/Dgef7zWsFoK/" target="_blank" rel="noopener"><div class="ic">⛓️</div><div><b>Reduce your chain maintenance cost</b><small>Chain care made simple</small></div></a>
+      <a class="tip" href="https://www.instagram.com/reel/Dgw_aPJs62H/" target="_blank" rel="noopener"><div class="ic">🛑</div><div><b>Why brake pads matter in every weather</b><small>Brakes explained</small></div></a>
+      <a class="tip" href="https://www.instagram.com/reel/Dgo1LW4Ogff/" target="_blank" rel="noopener"><div class="ic">❄️</div><div><b>Common winter problem of every bike</b><small>Winter care</small></div></a>
+      <a class="tip" href="https://www.instagram.com/reel/Dgt3m6KseR6/" target="_blank" rel="noopener"><div class="ic">⛽</div><div><b>KTM Duke 250 real mileage</b><small>Mileage proof</small></div></a>
+      <a class="tip" href="https://www.instagram.com/reel/Dg4bKBZsSR6/" target="_blank" rel="noopener"><div class="ic">📄</div><div><b>Documents to carry for traffic police</b><small>Ride stress-free</small></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- GEAR -->
+<section id="gear" class="gear" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">What I use</div>
+      <h2>My Gear</h2>
+      <p>Everything I ride and shoot with. Tested on real rides.</p>
+    </div>
+    <div class="grid gg">
+      <div class="card"><div class="thumb">🪖</div><div class="body"><h3>Helmet</h3><p>The helmet I ride with every day</p><a class="buy" href="https://link.amazon/B03AetGwM" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🧥</div><div class="body"><h3>Riding Jacket</h3><p>My riding jacket for daily and long rides</p><a class="buy" href="https://link.amazon/B0f9gDcGI" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🧤</div><div class="body"><h3>Gloves</h3><p>Grip and protection for every ride</p><a class="buy" href="https://link.amazon/B03V4LprL" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">📷</div><div class="body"><h3>Camera</h3><p>What I shoot my ride videos with</p><a class="buy" href="https://link.amazon/B0aJU8aXF" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🎙️</div><div class="body"><h3>Mic</h3><p>Clear voice even while riding</p><a class="buy" href="https://link.amazon/B0cbbfsvr" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">📱</div><div class="body"><h3>Phone Mount</h3><p>Holds my phone steady for navigation</p><a class="buy" href="https://link.amazon/B0cdmOJwT" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🛢️</div><div class="body"><h3>Chain Lube</h3><p>Keeps the chain smooth and quiet</p><a class="buy" href="https://link.amazon/B03hKBGLf" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🧽</div><div class="body"><h3>WD-40</h3><p>For rust and noisy moving parts</p><a class="buy" href="https://link.amazon/B08TnYc44" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+      <div class="card"><div class="thumb">🎨</div><div class="body"><h3>Paint</h3><p>For touch-ups and a fresh look</p><a class="buy" href="https://link.amazon/B07dQmxB9" target="_blank" rel="noopener sponsored">Check price</a></div></div>
+    </div>
+    <p class="note">* Some links above are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. It helps keep the channel running. 🙏</p>
+  </div>
+</section>
+
+<!-- EMI CALCULATOR -->
+<section id="emi">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Planning a new bike?</div>
+      <h2>Bike EMI Calculator</h2>
+      <p>Move the sliders to see your monthly EMI. Rough estimate only; your bank's final numbers may differ.</p>
+    </div>
+    <div class="emi">
+      <div>
+        <div class="field"><label>Loan amount <b id="vAmt"></b></label><input type="range" id="amt" min="20000" max="500000" step="5000" value="200000"></div>
+        <div class="field"><label>Interest rate (per year) <b id="vRate"></b></label><input type="range" id="rate" min="6" max="24" step="0.25" value="10.5"></div>
+        <div class="field"><label>Tenure <b id="vTen"></b></label><input type="range" id="ten" min="6" max="60" step="6" value="36"></div>
+      </div>
+      <div class="emi-out">
+        <span style="color:var(--muted);font-size:14px">Your monthly EMI</span>
+        <div class="big" id="emiOut">₹0</div>
+        <div class="row"><span>Total interest</span><b id="intOut">₹0</b></div>
+        <div class="row"><span>Total payable</span><b id="totOut">₹0</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLAB -->
+<section id="collab">
+  <div class="wrap">
+    <div class="collab">
+      <div>
+        <h2>Let's Work Together</h2>
+        <p>Riding gear, bike care, accessories, cameras: if your brand is made for riders, I'd love to talk. Reels, YouTube Shorts and honest reviews for a Hindi-speaking rider audience.</p>
+      </div>
+      <div style="text-align:center">
+        <!-- ADD_EMAIL: change the email below -->
+        <a class="btn" href="mailto:mostpunela.collab@gmail.com?subject=Collab%20with%20Mostpunela">✉️ Email for Collab</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="socials">
+      <a href="https://www.instagram.com/mostpunela/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+      <a href="https://www.youtube.com/@mostpunela" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+      <a href="mailto:mostpunela.collab@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm10 7.5L22 6H2l10 5.5zM2 8v10h20V8l-10 5.5L2 8z"/></svg></a>
+    </div>
+    <div class="brand" style="justify-content:center">MOST<span>PUNELA</span></div>
+    <small>Ride safe. Always wear a helmet. 🏍️</small>
+    <small>© <span id="yr"></span> Mostpunela. Some links on this page are affiliate links.</small>
+  </div>
+</footer>
+
+<script>
+  const fmt = n => "₹" + Math.round(n).toLocaleString("en-IN");
+  const amt = document.getElementById("amt"), rate = document.getElementById("rate"), ten = document.getElementById("ten");
+  function calc(){
+    const P = +amt.value, r = +rate.value / 12 / 100, n = +ten.value;
+    const emi = r === 0 ? P / n : P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+    document.getElementById("vAmt").textContent = fmt(P);
+    document.getElementById("vRate").textContent = rate.value + "%";
+    document.getElementById("vTen").textContent = n + " months";
+    document.getElementById("emiOut").textContent = fmt(emi);
+    document.getElementById("intOut").textContent = fmt(emi * n - P);
+    document.getElementById("totOut").textContent = fmt(emi * n);
+  }
+  [amt, rate, ten].forEach(el => el.addEventListener("input", calc));
+  calc();
+  document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
